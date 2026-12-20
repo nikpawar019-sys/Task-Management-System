@@ -211,3 +211,14 @@ Developed as a full-stack development project to demonstrate practical knowledge
 ## ⭐ Support
 
 If you find this project useful, consider giving the repository a star!
+
+## Application Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Registration Page
+![Registration Page](screenshots/register.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
